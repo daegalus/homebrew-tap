@@ -1,8 +1,8 @@
 cask "netbird-ui-linux" do
-  version "0.84.0"
+  version "0.86.0"
 
   on_linux do
-    sha256 "422f9087ee4da5d735b4070b41d1e9c4d4cb488402069b051c076a8615c1268c"
+    sha256 "cf97fa1ac2d1e5626e7b02e387f6a6b71057074cee54b576fa35bbb0b7a61f94"
   end
 
   url "https://github.com/netbirdio/netbird/releases/download/v#{version}/netbird-ui-linux_#{version}_linux_amd64.tar.gz"
