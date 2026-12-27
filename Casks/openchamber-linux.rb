@@ -1,11 +1,11 @@
 cask "openchamber-linux" do
-  version "2.11.2"
+  version "2.12.1"
 
   on_linux do
     arch arm: "aarch64", intel: "x86_64"
 
-    sha256 arm64_linux:  "19a41cc870d4a8f1d79f7d5507a41b824b894763a86d1531e737ef193f1b90f4",
-           x86_64_linux: "f7ea0558c5496964c2f12d8b6dc15cba0e480fb411da3a32df55523af79e8a0a"
+    sha256 arm64_linux:  "0725165ed78db844297784a5be54f7574e06ea8a73382b9035df60e30c7f40a8",
+           x86_64_linux: "eecd9a0883614ad176905e443b3a6ada45a0150a864337e83892bda827c58752"
   end
 
   url "https://github.com/openchamber/openchamber/releases/download/v#{version}/OpenChamber-#{version}-linux-#{arch}.rpm"
