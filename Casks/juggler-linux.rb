@@ -1,14 +1,14 @@
 cask "juggler-linux" do
-  version "0.8.3"
+  version "0.9.0"
 
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm64_linux:  "400ddcc7b8fd4cdb1441be500d5b1f91b287a8cef098899a72e1be44444f9333",
-           x86_64_linux: "49546ff1669b9b98c17d5caf1e2a89ac0a5e47b2482057d9b781558d6c3e386e"
+    sha256 arm64_linux:  "a725bf0e136ae00747b202d10967d8f6d83aae98f6bcf45399d383bec59da30b",
+           x86_64_linux: "4c469bda6eb24068daa69520fe352698ebfef20df48e673d0e9bbada63f851b3"
   end
 
-  url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/juggler-linux-#{arch}.tar.gz"
+  url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/juggler-linux-#{arch}.tar.xz"
   name "Juggler"
   desc "Visual workbench for AI coding agents"
   homepage "https://juggler.studio/"
