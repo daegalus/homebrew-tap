@@ -1,13 +1,13 @@
 cask "defguard-client-linux" do
   os linux: "linux"
 
-  version "2.2.2"
+  version "2.2.4"
 
   on_linux do
     arch arm: "aarch64", intel: "x86_64"
 
-    sha256 arm64_linux:  "4882019d386224580165d6dc0ec10bae227e6a86c78d1c5509096860db7bdbd6",
-           x86_64_linux: "de559c5e345ecaa91611c546031caf558605d703c8ec599f0ce7d68f753e3452"
+    sha256 arm64_linux:  "85add42570c4b51b1b808edfadf7a5e5737daffd1b293113af4b3fca41d418d8",
+           x86_64_linux: "a4ab4c4e0b8bd6995baa9d32b7136110cba90dc8aefd82c081f1b3114e2267c2"
 
     url "https://github.com/DefGuard/client/releases/download/v#{version}/defguard-client-#{version}-1.#{arch}.rpm"
     name "Defguard Client"
