@@ -1,11 +1,11 @@
 cask "juggler-linux" do
-  version "0.9.0"
+  version "0.9.1"
 
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm64_linux:  "a725bf0e136ae00747b202d10967d8f6d83aae98f6bcf45399d383bec59da30b",
-           x86_64_linux: "4c469bda6eb24068daa69520fe352698ebfef20df48e673d0e9bbada63f851b3"
+    sha256 arm64_linux:  "04d95033646afba34e143dc176c5a64ab3554cbbd284603d159002e342688f94",
+           x86_64_linux: "de32a973c503e0f823b214d4609e92c5b7b32a0be5cce8526724f81fe01e6c68"
   end
 
   url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/juggler-linux-#{arch}.tar.xz"
